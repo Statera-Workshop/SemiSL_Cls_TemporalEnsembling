@@ -1,0 +1,17 @@
+{
+ "name": "semib_temporal_ensembling",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8916,
+ "chance": 0.863,
+ "first10_loss": 0.79831,
+ "last10_loss": 0.00611,
+ "gpu_h": 0.032,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-24 15:58",
+ "notes": "Temporal Ensembling (Laine & Aila 2017): per-sample EMA of past predictions (alpha 0.6, bias-corrected) as target for the unlabelled crops, MSE on probabilities, Gaussian ramp-up to weight 10; 4000 steps; seed 777"
+}
